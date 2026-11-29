@@ -1,0 +1,14 @@
+{
+  "name": "lurkio-lens",
+  "version": "1.0.0",
+  "description": "Competitor ad teardown in your browser, with hybrid on-device + cloud AI (Firebase AI Logic).",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "firebase": "^13.4.0"
+  },
+  "type": "module"
+}

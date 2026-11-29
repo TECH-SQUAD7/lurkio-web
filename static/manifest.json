@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Lurkio Lens — competitor ad teardown",
+  "short_name": "Lurkio Lens",
+  "version": "1.0.0",
+  "description": "Break down a competitor's ads and landing page: hooks, offers, angles and a plan to beat them. On-device AI first, cloud when needed.",
+  "minimum_chrome_version": "139",
+  "action": { "default_title": "Open Lurkio Lens", "default_icon": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" } },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" },
+  "side_panel": { "default_path": "panel.html" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["sidePanel", "activeTab", "scripting", "storage"]
+}

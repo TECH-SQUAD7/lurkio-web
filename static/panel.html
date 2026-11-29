@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lurkio Lens</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="eye" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z" fill="#fff" fill-opacity=".95"/><circle cx="12" cy="12" r="3.6" fill="#4A22C9"/><circle cx="13.2" cy="10.8" r="1.1" fill="#fff"/></svg></span>
+      <div><h1>Lurkio Lens</h1><p class="sub">Competitor ad teardown</p></div>
+    </div>
+    <button id="device" class="status" type="button" title="On-device AI status">Checking AI…</button>
+  </header>
+
+  <section id="start" class="start">
+    <div class="intro">
+      <h2>Open a competitor's ads, then scan.</h2>
+      <p>Works on the Meta, LinkedIn and Google ad libraries, or on any landing page. Each ad is broken down on your device when it can be, so it stays private.</p>
+    </div>
+    <div class="row">
+      <button id="scan" class="btn primary" type="button">Scan this page</button>
+      <button id="pasteToggle" class="btn" type="button">Paste ad copy</button>
+    </div>
+    <div id="paste" class="paste" hidden>
+      <label for="brand">Competitor</label>
+      <input id="brand" placeholder="e.g. Notion" autocomplete="off">
+      <label for="pasteText">Ad copy (separate ads with a blank line and ---)</label>
+      <textarea id="pasteText" rows="7" placeholder="Paste one or more ads…"></textarea>
+      <button id="pasteGo" class="btn primary" type="button">Break down these ads</button>
+    </div>
+    <ol class="how">
+      <li><b>Scan</b> pulls every ad on the page.</li>
+      <li><b>Break down</b> tags hook, offer, angle and weakness, on-device first.</li>
+      <li><b>Battle plan</b> turns them into 3 ads that beat them.</li>
+    </ol>
+  </section>
+
+  <section id="results" hidden>
+    <div class="target">
+      <div>
+        <p class="sub" id="where"></p>
+        <h2 id="brandName"></h2>
+      </div>
+      <button id="reset" class="btn ghost" type="button">New scan</button>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="spectrum" id="spectrum" aria-label="Mix of ad angles" role="img"></div>
+    <div class="row">
+      <button id="analyze" class="btn primary" type="button">Break down all ads</button>
+      <button id="plan" class="btn" type="button" disabled>Battle plan</button>
+    </div>
+    <p class="privacy" id="privacy"></p>
+    <div id="planBox" class="plan" hidden></div>
+    <div id="list" class="list"></div>
+    <a class="lurkio" href="https://spyu.crevu.in" target="_blank" rel="noopener">Track this competitor every day with <b>Lurkio</b> ↗</a>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>
